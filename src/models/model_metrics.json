@@ -1,0 +1,26 @@
+{
+    "target": "temperature",
+    "features": [
+        "pressure",
+        "salinity",
+        "basin"
+    ],
+    "total_measurements": 83981,
+    "total_profiles": 110,
+    "train_measurements": 64746,
+    "test_measurements": 19235,
+    "train_profiles": 88,
+    "test_profiles": 22,
+    "results": {
+        "linear_regression": {
+            "MAE": 2.0691,
+            "RMSE": 2.9729,
+            "R2": 0.7221
+        },
+        "random_forest": {
+            "MAE": 0.7603,
+            "RMSE": 1.6714,
+            "R2": 0.9122
+        }
+    }
+}

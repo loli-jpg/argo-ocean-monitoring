@@ -32,3 +32,11 @@ logs/*.log
 # РћРЎ
 .DS_Store
 Thumbs.db
+.env
+.env.*
+!.env.example
+
+data_backup/
+
+# бученные модели (генерируются локально)
+*.joblib
